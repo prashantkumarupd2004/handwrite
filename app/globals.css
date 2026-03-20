@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Inter', 'Google Sans', system-ui, sans-serif;
+    background-color: #F8F9FA;
+    color: #202124;
+  }
+  a { text-decoration: none; }
+}
+
+@layer components {
+  .btn-google {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full font-medium text-sm transition-all duration-200 cursor-pointer border-0 outline-none;
+  }
+  .btn-primary {
+    @apply btn-google bg-google-blue text-white hover:bg-google-blue-dark shadow-google-sm hover:shadow-google active:scale-95;
+  }
+  .btn-secondary {
+    @apply btn-google bg-white text-google-gray border border-gray-300 hover:bg-gray-50 shadow-google-sm hover:shadow-google active:scale-95;
+  }
+  .btn-green {
+    @apply btn-google bg-google-green text-white hover:bg-green-600 shadow-google-sm active:scale-95;
+  }
+  .btn-red {
+    @apply btn-google bg-google-red text-white hover:bg-red-600 shadow-google-sm active:scale-95;
+  }
+  .btn-yellow {
+    @apply btn-google bg-google-yellow text-google-dark hover:bg-yellow-400 shadow-google-sm active:scale-95;
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-gray-200 shadow-google-sm p-6;
+  }
+  .card-hover {
+    @apply card hover:shadow-google transition-shadow duration-200;
+  }
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-gray-300 text-sm bg-white text-google-dark placeholder-gray-400 outline-none transition-all duration-200 focus:border-google-blue focus:ring-2 focus:ring-blue-100;
+  }
+  .label {
+    @apply block text-sm font-medium text-google-gray mb-1.5;
+  }
+  .page-header {
+    @apply text-2xl font-bold text-google-dark mb-1;
+  }
+  .page-sub {
+    @apply text-sm text-google-gray;
+  }
+  .badge-pending  { @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200; }
+  .badge-approved { @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200; }
+  .badge-writing  { @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-purple-50 text-purple-700 border border-purple-200; }
+  .badge-dispatched { @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-orange-50 text-orange-700 border border-orange-200; }
+  .badge-delivered { @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-green-50 text-google-green border border-green-200; }
+}
